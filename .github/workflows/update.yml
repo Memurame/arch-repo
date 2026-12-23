@@ -1,0 +1,26 @@
+# Aktualisiert das Pacman-Repo täglich, bei Änderungen hier und auf Knopfdruck.
+name: Pacman-Repo aktualisieren
+
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  push:
+    branches: [main]
+    paths: [quellen.txt, update.sh, .github/workflows/update.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: pacman-repo
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    container: archlinux:base-devel
+    steps:
+      - run: pacman -Syu --noconfirm --needed git github-cli
+      - uses: actions/checkout@v4
+      - run: bash update.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
