@@ -1,6 +1,6 @@
 # arch-repo
 
-Eigenes Pacman-Repo für Arch Linux (x86_64). Enthält zurzeit [pdrive-sync](https://github.com/Memurame/pdrive-sync-nixos).
+Eigenes Pacman-Repo für Arch Linux (x86_64). Enthält zurzeit [pdrive-sync](https://github.com/Memurame/pdrive-sync).
 
 ## Einrichten
 

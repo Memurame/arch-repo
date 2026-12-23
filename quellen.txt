@@ -1,2 +1,2 @@
 # GitHub-Repos, deren neuestes Release ein *.pkg.tar.zst enthält (eins pro Zeile)
-Memurame/pdrive-sync-nixos
+Memurame/pdrive-sync
