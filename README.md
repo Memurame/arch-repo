@@ -1,6 +1,6 @@
 # arch-repo
 
-Eigenes Pacman-Repo für Arch Linux (x86_64). Enthält zurzeit [pdrive-sync](https://github.com/Memurame/pdrive-sync).
+Eigenes Pacman-Repo für Arch Linux (x86_64). Enthält zurzeit [pdrive-sync](https://github.com/Memurame/pdrive-sync) und [netdoku](https://github.com/Memurame/netdoku).
 
 ## Einrichten
 
@@ -16,6 +16,7 @@ Dann installieren:
 
 ```sh
 sudo pacman -Syu pdrive-sync
+sudo pacman -Syu netdoku
 ```
 
 Updates kommen danach mit `sudo pacman -Syu`. Die Pakete sind nicht signiert.
